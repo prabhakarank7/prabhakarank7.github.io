@@ -1,0 +1,710 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Prabhakaran Kesavan — PMP-certified technology delivery and business transformation professional with 17+ years across BFSI, analytics, reporting transformation and automation.">
+  <meta name="theme-color" content="#081321">
+  <title>Prabhakaran Kesavan | Project &amp; Transformation Leadership</title>
+
+  <!-- Bootstrap 5: responsive layout, spacing, typography and components -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --ink: #eaf1f8;
+      --muted: #9aabbd;
+      --navy: #081321;
+      --navy-2: #0d1d2e;
+      --panel: #102337;
+      --panel-2: #132b41;
+      --line: rgba(173, 199, 222, .15);
+      --teal: #48dfc2;
+      --blue: #67aaff;
+      --gold: #e8c27c;
+      --white: #ffffff;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--navy);
+      font-family: "DM Sans", sans-serif;
+      line-height: 1.65;
+    }
+    h1, h2, h3, h4, .navbar-brand { font-family: "Manrope", sans-serif; letter-spacing: -.035em; }
+    a { color: var(--teal); text-decoration: none; }
+    a:hover { color: #91f6e4; }
+    .text-muted-custom { color: var(--muted) !important; }
+    .section { padding: 6rem 0; }
+    .section-alt { background: #0a1928; }
+    .eyebrow {
+      color: var(--teal); text-transform: uppercase; letter-spacing: .16em;
+      font-size: .74rem; font-weight: 700;
+    }
+    .section-title { font-weight: 800; font-size: clamp(2rem, 4vw, 3.1rem); line-height: 1.12; }
+    .section-lead { color: var(--muted); max-width: 760px; }
+    .navbar {
+      background: rgba(7, 18, 31, .88);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--line);
+    }
+    .navbar-brand { color: var(--ink); font-weight: 800; letter-spacing: -.04em; }
+    .brand-mark {
+      width: 34px; height: 34px; display: inline-grid; place-items: center;
+      border: 1px solid rgba(72,223,194,.55); border-radius: 11px;
+      color: var(--teal); font-size: .8rem; margin-right: .55rem;
+      background: rgba(72,223,194,.08);
+    }
+    .navbar .nav-link { color: #c1cfdd; font-size: .9rem; font-weight: 600; }
+    .navbar .nav-link:hover, .navbar .nav-link:focus { color: var(--teal); }
+    .navbar-toggler { border-color: var(--line); }
+    .navbar-toggler:focus { box-shadow: 0 0 0 .2rem rgba(72,223,194,.18); }
+    .navbar-toggler-icon { filter: invert(1); }
+
+    .hero {
+      position: relative; overflow: hidden; min-height: 760px;
+      padding: 9.5rem 0 6rem;
+      background:
+        radial-gradient(ellipse at 78% 30%, rgba(44, 126, 161, .25), transparent 36%),
+        radial-gradient(ellipse at 16% 85%, rgba(23, 130, 121, .13), transparent 34%),
+        linear-gradient(135deg, #081321 0%, #0b1c2d 60%, #0b2030 100%);
+    }
+    .hero::before {
+      content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .22;
+      background-image: radial-gradient(rgba(176, 210, 230, .45) .7px, transparent .7px);
+      background-size: 25px 25px;
+      mask-image: linear-gradient(to right, transparent 20%, black 100%);
+    }
+    .hero-content { position: relative; z-index: 1; }
+    .hero h1 { font-size: clamp(2.8rem, 6vw, 5.4rem); line-height: 1.03; font-weight: 800; max-width: 850px; }
+    .gradient-text {
+      background: linear-gradient(95deg, var(--teal), #7fb7ff 70%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .hero-copy { max-width: 690px; font-size: 1.13rem; color: #b4c3d2; }
+    .hero-kicker { display: inline-flex; align-items: center; gap: .6rem; border: 1px solid rgba(72,223,194,.27); background: rgba(72,223,194,.07); color: #a6f4e6; border-radius: 50rem; padding: .48rem .9rem; font-size: .82rem; font-weight: 600; }
+    .pulse-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--teal); box-shadow: 0 0 0 5px rgba(72,223,194,.1); }
+    .btn-accent { color: #062019; background: var(--teal); border: 1px solid var(--teal); font-weight: 800; padding: .85rem 1.2rem; border-radius: 12px; }
+    .btn-accent:hover { color: #041a15; background: #8bf0df; border-color: #8bf0df; transform: translateY(-2px); }
+    .btn-outline-light-custom { border: 1px solid rgba(220,237,250,.35); color: var(--ink); padding: .85rem 1.2rem; border-radius: 12px; font-weight: 700; }
+    .btn-outline-light-custom:hover { background: rgba(255,255,255,.08); color: var(--white); border-color: rgba(220,237,250,.7); }
+    /* Hero portrait composition: four labels follow the marked left, top, right and bottom positions. */
+    .hero-visual {
+      position: relative;
+      width: min(100%, 484px);
+      max-width: 484px;
+      aspect-ratio: 1 / 1;
+      height: auto;
+      min-height: 0;
+      margin-inline: auto;
+      display: block;
+      padding: 0;
+      isolation: isolate;
+      overflow: visible;
+    }
+    .orbit {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      width: 82.2%;
+      aspect-ratio: 1;
+      border: 1px solid rgba(105,178,207,.25);
+      border-radius: 50%;
+      box-shadow: 0 0 80px rgba(44,157,161,.09), inset 0 0 60px rgba(44,157,161,.06);
+      z-index: 0;
+      pointer-events: none;
+    }
+    .orbit::before, .orbit::after {
+      content: "";
+      position: absolute;
+      inset: 12%;
+      border: 1px dashed rgba(103,170,255,.22);
+      border-radius: 50%;
+    }
+    .orbit::after {
+      inset: 26%;
+      border-style: solid;
+      border-color: rgba(72,223,194,.2);
+    }
+    .orbit-core.hero-portrait-frame {
+      position: absolute;
+      left: 27.48%;
+      top: 16.53%;
+      width: 44.42%;
+      height: 66.94%;
+      padding: 0;
+      overflow: hidden;
+      border-radius: 21px;
+      display: block;
+      background: transparent;
+      border: 0;
+      outline: 0;
+      box-shadow: none;
+      z-index: 1;
+    }
+    .hero-portrait {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center center;
+      border: 0;
+      outline: 0;
+      box-shadow: none;
+    }
+    .float-chip {
+      position: absolute;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 0 12px;
+      border-radius: 13px;
+      border: 1px solid rgba(4,13,24,.92);
+      background: rgba(13,31,48,.97);
+      color: #eaf1f8;
+      font-size: clamp(8px, 2.38vw, 11.5px);
+      line-height: 1;
+      font-weight: 700;
+      white-space: nowrap;
+      text-align: center;
+      z-index: 3;
+      box-shadow: 0 9px 24px rgba(0,0,0,.18);
+    }
+    /* Label positions match the approved 484 x 484 reference composition. */
+    .chip-one { left: 4.55%; top: 11.78%; width: 40.5%; height: 7.02%; } /* Business Transformation */
+    .chip-four { left: 2.07%; top: 40.7%; width: 34.1%; height: 7.64%; } /* Project Management */
+    .chip-three { left: 63.64%; top: 32.02%; width: 34.3%; height: 7.64%; } /* AI-enabled Delivery */
+    .chip-two { left: 57.44%; top: 75.41%; width: 34.3%; height: 7.23%; } /* Data & Automation */
+    
+    .hero-stats { border-top: 1px solid var(--line); margin-top: 4.5rem; padding-top: 1.6rem; }
+    .hero-stat strong { display: block; font: 800 1.7rem "Manrope", sans-serif; color: var(--ink); }
+    .hero-stat span { color: var(--muted); font-size: .78rem; }
+
+    .surface-card {
+      height: 100%; background: linear-gradient(145deg, rgba(18,42,62,.92), rgba(12,30,46,.95));
+      border: 1px solid var(--line); border-radius: 20px; padding: 1.55rem;
+      transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+    }
+    .surface-card:hover { transform: translateY(-5px); border-color: rgba(72,223,194,.38); box-shadow: 0 18px 45px rgba(0,0,0,.2); }
+    .icon-box { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 14px; color: var(--teal); background: rgba(72,223,194,.1); border: 1px solid rgba(72,223,194,.2); font-size: 1.25rem; }
+    .metric-card { padding: 1.35rem; border: 1px solid var(--line); border-radius: 17px; background: rgba(16,35,55,.75); height: 100%; }
+    .metric-number { display: block; color: var(--teal); font: 800 clamp(1.8rem, 3vw, 2.5rem) "Manrope", sans-serif; letter-spacing: -.05em; }
+    .metric-label { color: #b0c1d0; font-size: .85rem; }
+    .timeline { position: relative; padding-left: 1.6rem; }
+    .timeline::before { content: ""; position: absolute; left: 5px; top: 8px; bottom: 12px; width: 1px; background: linear-gradient(var(--teal), rgba(103,170,255,.1)); }
+    .timeline-item { position: relative; padding: 0 0 2.1rem 1.3rem; }
+    .timeline-item::before { content: ""; position: absolute; left: -1.6rem; top: 7px; width: 11px; height: 11px; border-radius: 50%; background: var(--teal); border: 3px solid #0b1b2a; box-shadow: 0 0 0 1px rgba(72,223,194,.45); }
+    .timeline-date { color: var(--teal); text-transform: uppercase; letter-spacing: .12em; font-size: .73rem; font-weight: 800; }
+    .role-title { color: var(--ink); font-size: 1.12rem; font-weight: 800; }
+    .company { color: #b4c4d1; font-weight: 600; }
+    .skill-tag { display: inline-block; margin: .25rem .25rem .25rem 0; padding: .42rem .7rem; border: 1px solid rgba(161,191,214,.18); border-radius: 50rem; color: #c6d5e2; background: rgba(255,255,255,.025); font-size: .79rem; }
+    .project-card { overflow: hidden; }
+    .project-top { min-height: 150px; border-radius: 15px; padding: 1.2rem; display: flex; align-items: flex-end; position: relative; overflow: hidden; background: linear-gradient(135deg, #123a4c, #12253f); }
+    .project-top::before { content: ""; position: absolute; width: 220px; height: 220px; border: 1px solid rgba(117,235,219,.23); border-radius: 50%; right: -55px; top: -110px; box-shadow: 0 0 0 22px rgba(117,235,219,.035), 0 0 0 50px rgba(117,235,219,.025); }
+    .project-top.blue { background: linear-gradient(135deg, #172f59, #10283a); }
+    .project-top.gold { background: linear-gradient(135deg, #4b3b28, #142c3c); }
+    .project-symbol { position: relative; z-index: 1; font: 800 2rem "Manrope", sans-serif; color: rgba(226,250,248,.92); }
+    .status-pill { display: inline-flex; align-items: center; border-radius: 50rem; padding: .32rem .65rem; font-size: .7rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
+    .status-prototype { color: #a8d5ff; background: rgba(103,170,255,.12); border: 1px solid rgba(103,170,255,.25); }
+    .status-progress { color: #f2d49c; background: rgba(232,194,124,.12); border: 1px solid rgba(232,194,124,.28); }
+    .focus-panel { border-radius: 22px; padding: clamp(1.5rem, 4vw, 2.5rem); background: linear-gradient(135deg, rgba(21,58,76,.95), rgba(13,35,54,.95)); border: 1px solid rgba(72,223,194,.22); }
+    .leadership-step { height: 100%; padding: 1.35rem; border-radius: 17px; border: 1px solid var(--line); background: rgba(16,35,55,.62); }
+    .step-index { color: var(--teal); font: 800 1.05rem "Manrope", sans-serif; letter-spacing: .08em; }
+    .case-card { height: 100%; border: 1px solid var(--line); border-radius: 20px; padding: 1.55rem; background: linear-gradient(145deg, rgba(18,42,62,.94), rgba(10,27,43,.98)); }
+    .case-label { color: var(--teal); font-size: .72rem; text-transform: uppercase; letter-spacing: .12em; font-weight: 800; }
+    .case-metric { display: inline-block; padding: .38rem .65rem; margin: .18rem .15rem .18rem 0; border-radius: 10px; color: #baf7ed; background: rgba(72,223,194,.08); border: 1px solid rgba(72,223,194,.18); font-size: .78rem; font-weight: 700; }
+    .capability-note { border-left: 2px solid rgba(72,223,194,.5); padding-left: 1rem; }
+    .focus-number { color: rgba(72,223,194,.24); font: 800 2.5rem "Manrope", sans-serif; }
+    .cert-line { border-left: 2px solid rgba(72,223,194,.45); padding: .1rem 0 .1rem 1rem; }
+    .contact-panel { background: linear-gradient(135deg, #102a40, #0c1d2e); border: 1px solid var(--line); border-radius: 24px; padding: clamp(1.5rem, 5vw, 3.25rem); }
+    footer { border-top: 1px solid var(--line); color: #879bad; background: #07121f; }
+    .footer-link { color: #b6c8d7; }
+    .footer-link:hover { color: var(--teal); }
+    .small-note { font-size: .82rem; color: var(--muted); }
+    .back-to-top { position: fixed; bottom: 22px; right: 22px; z-index: 20; width: 42px; height: 42px; display: grid; place-items: center; background: var(--teal); color: #061b16; border-radius: 13px; font-weight: 900; box-shadow: 0 9px 25px rgba(0,0,0,.28); }
+    .back-to-top:hover { color: #061b16; background: #91f6e4; }
+    :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+    @media (max-width: 991.98px) {
+      .hero { min-height: auto; padding-top: 8rem; }
+      .hero-visual {
+        width: min(100%, 484px);
+        aspect-ratio: 1 / 1;
+        min-height: 0;
+        margin: 2rem auto 0;
+      }
+    }
+    @media (max-width: 575.98px) {
+      .section { padding: 4.5rem 0; }
+      .hero { padding: 7.5rem 0 4rem; }
+      .hero-visual {
+        width: min(100%, 484px);
+        aspect-ratio: 1 / 1;
+        min-height: 0;
+        margin-top: 1.5rem;
+      }
+      .orbit { width: 82.2%; }
+      .orbit-core.hero-portrait-frame { border-radius: 4.34%; }
+      .float-chip {
+        gap: 1.65%;
+        padding: 0 2.48%;
+        font-size: clamp(8px, 2.38vw, 11.5px);
+      }
+      .hero-stats { margin-top: 2.5rem; }
+    }
+    @media (max-width: 400px) {
+      .float-chip {
+        font-size: clamp(7.5px, 2.35vw, 9.4px);
+        padding-left: 2.2%;
+        padding-right: 2.2%;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg fixed-top" aria-label="Main navigation">
+    <div class="container py-2">
+      <a class="navbar-brand d-flex align-items-center" href="#home" aria-label="Prabhakaran Kesavan home">
+        <span class="brand-mark">PK</span> Prabhakaran<span class="d-none d-sm-inline">&nbsp;Kesavan</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2 pt-3 pt-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#highlights">Impact</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#leadership">Leadership</a></li>
+          <li class="nav-item"><a class="nav-link" href="#case-studies">Case Studies</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#capabilities">Capabilities</a></li>
+          <li class="nav-item ms-lg-2"><a class="btn btn-accent btn-sm px-3 py-2" href="#contact">Let's Connect <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero -->
+    <header class="hero" id="home">
+      <div class="container hero-content">
+        <div class="row align-items-center gy-4">
+          <div class="col-lg-7">
+            <div class="hero-kicker mb-4"><span class="pulse-dot"></span> Project Delivery · Transformation · Data · Automation</div>
+            <p class="eyebrow mb-3">PMP-certified transformation professional</p>
+            <h1 class="mb-4">Leading change through <span class="gradient-text">project delivery, technology &amp; transformation.</span></h1>
+            <p class="hero-copy mb-4">I'm Prabhakaran Kesavan — a PMP-certified technology delivery and business transformation professional with 17+ years across financial-services operations, business analysis, analytics, reporting modernisation and automation. I bring a strong BFSI foundation and remain open to transformation leadership opportunities across industries.</p>
+            <div class="d-flex flex-wrap gap-3">
+              <a class="btn btn-accent" href="#projects">Explore My Work <span aria-hidden="true">↘</span></a>
+              <a class="btn btn-outline-light-custom" href="mailto:prabhakarankayseven@gmail.com?subject=Request%20for%20Professional%20Resume">Request My Resume <span aria-hidden="true">↗</span></a>
+            </div>
+            <p class="small-note mt-3 mb-0">Based in Coimbatore, India · Open to project, technology delivery and transformation leadership opportunities across industries</p>
+          </div>
+          <div class="col-lg-5">
+            <div class="hero-visual" aria-label="Professional portrait with project management, business transformation, data and automation, and AI-enabled delivery themes">
+              <div class="orbit" aria-hidden="true"></div>
+              <div class="orbit-core hero-portrait-frame">
+                <img class="hero-portrait" src="assets/prabhakaran-hero.webp" alt="Professional portrait of Prabhakaran Kesavan" width="848" height="1260" fetchpriority="high">
+              </div>
+              <div class="float-chip chip-four">▦ &nbsp; Project Management</div>
+              <div class="float-chip chip-one">◈ &nbsp; Business Transformation</div>
+              <div class="float-chip chip-three">✧ &nbsp; AI-enabled Delivery</div>
+              <div class="float-chip chip-two">⌘ &nbsp; Data &amp; Automation</div>
+            </div>
+          </div>
+        </div>
+        <div class="row hero-stats g-3">
+          <div class="col-6 col-md-3 hero-stat"><strong>17+</strong><span>Years of experience</span></div>
+          <div class="col-6 col-md-3 hero-stat"><strong>12+</strong><span>Analytics team led</span></div>
+          <div class="col-6 col-md-3 hero-stat"><strong>40+</strong><span>Reports migrated to Power BI</span></div>
+          <div class="col-6 col-md-3 hero-stat"><strong>95.8%</strong><span>Reduction in AP/AR reporting effort</span></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="row g-5 align-items-start">
+          <div class="col-lg-5">
+            <p class="eyebrow mb-3">About me</p>
+            <h2 class="section-title mb-4">Business context.<br><span class="gradient-text">Technology execution.</span><br>Measurable impact.</h2>
+            <p class="section-lead">My career has grown at the intersection of financial-services operations, business analysis, data, project delivery and automation. I bring an outcome-focused mindset to change initiatives: understand the business problem, align people, structure delivery, manage execution and measure the result.</p>
+          </div>
+          <div class="col-lg-7">
+            <p class="text-muted-custom mb-4">Across RPM Global and Tata Consultancy Services, I have worked on analytics delivery, reporting modernisation, workforce reporting, process automation and stakeholder-led improvement initiatives. My experience includes assignments supporting Lloyds Bank, Aegon UK, Allianz Life US and Nielsen AI.</p>
+            <p class="text-muted-custom mb-4">BFSI is my strongest domain foundation, and it is a preferred market for my next role. I am equally open to strong opportunities in technology, consulting, manufacturing, retail, energy, healthcare and other sectors where project delivery, automation, data and AI-enabled transformation create measurable business value.</p>
+            <div class="row g-3">
+              <div class="col-sm-6"><div class="surface-card"><div class="icon-box mb-3">↗</div><h3 class="h5 fw-bold">Delivery-led</h3><p class="small-note mb-0">Plans, milestones, RAID, stakeholder alignment and outcome-focused execution.</p></div></div>
+              <div class="col-sm-6"><div class="surface-card"><div class="icon-box mb-3">◎</div><h3 class="h5 fw-bold">Business-minded</h3><p class="small-note mb-0">Financial-services domain context, transferable operational insight and measurable process improvement across business environments.</p></div></div>
+              <div class="col-sm-6"><div class="surface-card"><div class="icon-box mb-3">⌘</div><h3 class="h5 fw-bold">Technology-enabled</h3><p class="small-note mb-0">Power Platform, BI, Python automation and application prototyping.</p></div></div>
+              <div class="col-sm-6"><div class="surface-card"><div class="icon-box mb-3">✧</div><h3 class="h5 fw-bold">Future-focused</h3><p class="small-note mb-0">Applied AI concepts, computer vision and responsible AI-enabled workflows.</p></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Impact -->
+    <section class="section section-alt" id="highlights">
+      <div class="container">
+        <div class="mb-5">
+          <p class="eyebrow mb-3">Selected career impact</p>
+          <h2 class="section-title mb-3">Outcomes that matter.</h2>
+          <p class="section-lead">A selection of measurable improvements and leadership outcomes from my professional experience.</p>
+        </div>
+        <div class="row g-3 g-lg-4">
+          <div class="col-6 col-lg-3"><div class="metric-card"><span class="metric-number">95.8%</span><span class="metric-label">Reduction in AP/AR reporting effort — from 12 hours to 30 minutes</span></div></div>
+          <div class="col-6 col-lg-3"><div class="metric-card"><span class="metric-number">92.5%</span><span class="metric-label">Reduction in Python email distribution time — 450 employees</span></div></div>
+          <div class="col-6 col-lg-3"><div class="metric-card"><span class="metric-number">40+</span><span class="metric-label">Legacy Excel reports migrated to Power BI</span></div></div>
+          <div class="col-6 col-lg-3"><div class="metric-card"><span class="metric-number">70%</span><span class="metric-label">Improvement in workforce tracking efficiency in a pilot solution</span></div></div>
+          <div class="col-6 col-lg-3"><div class="metric-card"><span class="metric-number">12+</span><span class="metric-label">Analytics professionals managed and coached</span></div></div>
+          <div class="col-6 col-lg-3"><div class="metric-card"><span class="metric-number">3,000+</span><span class="metric-label">Submissions enabled through a workforce reporting pilot</span></div></div>
+          <div class="col-6 col-lg-3"><div class="metric-card"><span class="metric-number">50%</span><span class="metric-label">Reduction in report load times after migration</span></div></div>
+          <div class="col-6 col-lg-3"><div class="metric-card"><span class="metric-number">20%</span><span class="metric-label">Improvement in stakeholder CSAT in the TCS role</span></div></div>
+        </div>
+        <p class="small-note mt-3">Figures reflect reported outcomes from specific projects and roles; they are not aggregated across the entire career.</p>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="mb-5">
+          <p class="eyebrow mb-3">Professional journey</p>
+          <h2 class="section-title mb-3">Experience across operations, data &amp; transformation.</h2>
+          <p class="section-lead">A career built across banking, insurance, market research, analytics and global business operations.</p>
+        </div>
+        <div class="row">
+          <div class="col-lg-9">
+            <div class="timeline">
+              <article class="timeline-item">
+                <div class="timeline-date">March 2023 – Present</div>
+                <h3 class="role-title mt-2 mb-1">Senior Data Analyst | Project Delivery &amp; Automation</h3>
+                <div class="company mb-3">RPM Global Business Capability Center Pvt. Ltd. · Coimbatore</div>
+                <ul class="text-muted-custom mb-0">
+                  <li>Coordinate 5+ cross-functional analytics and automation initiatives across four global segments, using project plans, milestone trackers, RAID logs and action registers.</li>
+                  <li>Engage 20+ functional leaders and senior stakeholders to align reporting priorities and business requirements.</li>
+                  <li>Led a Power Apps and SharePoint workforce reporting pilot supporting 3,000+ submissions and 70% improvement in tracking efficiency.</li>
+                  <li>Coordinated AP/AR Power BI dashboards that reduced reporting effort from 12 hours to 30 minutes.</li>
+                  <li>Scoped and delivered Python email distribution automation for 450 employees, reducing delivery time from 10 hours to 45 minutes.</li>
+                </ul>
+              </article>
+              <article class="timeline-item">
+                <div class="timeline-date">May 2018 – March 2023</div>
+                <h3 class="role-title mt-2 mb-1">Assistant Manager – MI &amp; Reporting (Lloyds Bank)</h3>
+                <div class="company mb-3">Tata Consultancy Services · Bengaluru</div>
+                <ul class="text-muted-custom mb-0">
+                  <li>Managed a 12+ member analytics team and coordinated 30+ reporting and analytics initiatives.</li>
+                  <li>Acted as a key liaison for 6+ senior stakeholders and improved stakeholder CSAT by 20%.</li>
+                  <li>Led migration of 40+ legacy Excel reports to Power BI, reducing report load times by 50% and ad hoc reporting requests by 35%.</li>
+                  <li>Established standardised reporting frameworks and quality controls, reducing manual reporting effort by 25%.</li>
+                </ul>
+              </article>
+              <article class="timeline-item">
+                <div class="timeline-date">January 2016 – April 2018</div>
+                <h3 class="role-title mt-2 mb-1">Senior Data Analyst – MI &amp; Reporting (Lloyds Bank)</h3>
+                <div class="company mb-3">Tata Consultancy Services · Bengaluru</div>
+                <ul class="text-muted-custom mb-0">
+                  <li>Delivered 400+ business reports and dashboards across 10+ departments.</li>
+                  <li>Automated recurring MIS reports using Excel VBA, reducing report generation time from 10 minutes to under one minute.</li>
+                  <li>Introduced data validation controls that reduced reporting errors by 35% and mentored five junior analysts.</li>
+                </ul>
+              </article>
+              <article class="timeline-item">
+                <div class="timeline-date">April 2014 – December 2015</div>
+                <h3 class="role-title mt-2 mb-1">Senior Market Research Analyst – Nielsen AI</h3>
+                <div class="company mb-3">Tata Consultancy Services · Bengaluru</div>
+                <ul class="text-muted-custom mb-0">
+                  <li>Analysed FMCG market data across Asia-Pacific, supporting pricing strategy, competitor analysis and consumer segmentation.</li>
+                  <li>Re-engineered 30+ legacy AZTEC Excel reports using Nielsen POS scan data.</li>
+                  <li>Prepared market trends, mapping and market-sizing presentations for the Australian retail sector.</li>
+                </ul>
+              </article>
+              <article class="timeline-item">
+                <div class="timeline-date">January 2013 – March 2014</div>
+                <h3 class="role-title mt-2 mb-1">Business Analyst – Aegon UK</h3>
+                <div class="company mb-3">Tata Consultancy Services · Bengaluru</div>
+                <ul class="text-muted-custom mb-0">
+                  <li>Supported business analysis activities for a technical implementation initiative involving Splunk, working alongside an experienced Business Analyst.</li>
+                  <li>Contributed to requirements, user stories, use cases and project documentation using Jira, Confluence and Visio.</li>
+                </ul>
+              </article>
+              <article class="timeline-item pb-0">
+                <div class="timeline-date">October 2009 – December 2012</div>
+                <h3 class="role-title mt-2 mb-1">Senior Executive – Allianz Life US, Claims Settlement</h3>
+                <div class="company mb-3">Tata Consultancy Services · Bengaluru</div>
+                <ul class="text-muted-custom mb-0">
+                  <li>Processed 30–50 life insurance and annuity claims per week, following established procedures and controls.</li>
+                  <li>Worked within HIPAA, AML and internal compliance requirements and escalated potentially suspicious claims for investigation.</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+          <div class="col-lg-3 mt-4 mt-lg-0">
+            <div class="surface-card">
+              <p class="eyebrow mb-3">Industry experience</p>
+              <h3 class="h5 fw-bold">Strong BFSI foundation</h3>
+              <p class="small-note">Banking and insurance assignments supporting:</p>
+              <div class="d-flex flex-wrap gap-2 mb-3"><span class="skill-tag">Lloyds Bank</span><span class="skill-tag">Aegon UK</span><span class="skill-tag">Allianz Life US</span></div>
+              <div class="border-top pt-3" style="border-color: var(--line) !important;">
+                <p class="eyebrow mb-2">Also experienced in</p>
+                <p class="text-muted-custom small mb-0">Also open to transformation roles across technology, consulting, manufacturing, retail, healthcare, energy and other business sectors.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project & Transformation Leadership -->
+    <section class="section section-alt" id="leadership">
+      <div class="container">
+        <div class="row align-items-end g-4 mb-5">
+          <div class="col-lg-8">
+            <p class="eyebrow mb-3">Project &amp; transformation leadership</p>
+            <h2 class="section-title mb-3">Turning business priorities into governed delivery.</h2>
+            <p class="section-lead">My delivery approach connects business outcomes, people, plans, governance and measurable results. The examples below reflect capabilities built through cross-functional initiatives, reporting transformation and team leadership.</p>
+          </div>
+          <div class="col-lg-4">
+            <div class="capability-note">
+              <p class="small-note mb-1">Leadership foundation</p>
+              <p class="fw-bold mb-1">PMP · Team leadership · Stakeholder alignment</p>
+              <p class="small-note mb-0">Project delivery experience across banking, insurance, analytics and global business operations.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-3 g-lg-4 mb-5">
+          <div class="col-md-6 col-lg-3"><article class="leadership-step"><div class="step-index mb-3">01 / ALIGN</div><h3 class="h5 fw-bold">Define the outcome</h3><p class="small-note mb-0">Clarify the business problem, stakeholders, objectives, scope boundaries, assumptions and measures of success.</p></article></div>
+          <div class="col-md-6 col-lg-3"><article class="leadership-step"><div class="step-index mb-3">02 / PLAN</div><h3 class="h5 fw-bold">Structure the work</h3><p class="small-note mb-0">Translate priorities into delivery activities, milestones, dependencies, owners, resource considerations and checkpoints.</p></article></div>
+          <div class="col-md-6 col-lg-3"><article class="leadership-step"><div class="step-index mb-3">03 / GOVERN</div><h3 class="h5 fw-bold">Maintain delivery control</h3><p class="small-note mb-0">Use progress tracking, RAID visibility, stakeholder communication, issue follow-up and decision escalation.</p></article></div>
+          <div class="col-md-6 col-lg-3"><article class="leadership-step"><div class="step-index mb-3">04 / REALISE</div><h3 class="h5 fw-bold">Deliver and improve</h3><p class="small-note mb-0">Coordinate validation, adoption, operational handover and measurement of process or business outcomes.</p></article></div>
+        </div>
+
+        <div class="row g-3 g-lg-4">
+          <div class="col-6 col-lg-3"><div class="metric-card"><span class="metric-number">5+</span><span class="metric-label">Cross-functional initiatives coordinated across four global segments</span></div></div>
+          <div class="col-6 col-lg-3"><div class="metric-card"><span class="metric-number">20+</span><span class="metric-label">Functional leaders and senior stakeholders engaged</span></div></div>
+          <div class="col-6 col-lg-3"><div class="metric-card"><span class="metric-number">12+</span><span class="metric-label">Analytics team members managed and coached</span></div></div>
+          <div class="col-6 col-lg-3"><div class="metric-card"><span class="metric-number">30+</span><span class="metric-label">Reporting and analytics initiatives coordinated at TCS</span></div></div>
+        </div>
+        <p class="small-note mt-3">This is a summary of delivery practices and experience evidence, not a claim that every listed artefact or governance mechanism was used in every initiative.</p>
+      </div>
+    </section>
+
+    <!-- Professional case studies -->
+    <section class="section" id="case-studies">
+      <div class="container">
+        <div class="mb-5">
+          <p class="eyebrow mb-3">Selected professional case studies</p>
+          <h2 class="section-title mb-3">Delivery, transformation and measurable impact.</h2>
+          <p class="section-lead">Examples drawn from professional experience. They focus on the business context, delivery contribution and reported outcomes, while respecting client confidentiality.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <article class="case-card">
+              <p class="case-label mb-3">TCS · Lloyds Bank assignment</p>
+              <h3 class="h4 fw-bold">Enterprise reporting modernisation</h3>
+              <p class="text-muted-custom">A reporting transformation involving the migration of 40+ legacy Excel reports to Power BI, alongside team and stakeholder coordination.</p>
+              <p class="small-note fw-bold mb-2">Delivery contribution</p>
+              <ul class="text-muted-custom small ps-3"><li>Managed a 12+ member analytics team and coordinated reporting initiatives.</li><li>Worked with senior stakeholders to align reporting priorities.</li><li>Established standardised reporting frameworks and quality controls.</li></ul>
+              <div class="mt-3"><span class="case-metric">40+ reports migrated</span><span class="case-metric">50% faster report loads</span><span class="case-metric">35% fewer ad hoc requests</span></div>
+            </article>
+          </div>
+          <div class="col-lg-4">
+            <article class="case-card">
+              <p class="case-label mb-3">RPM Global · Workforce reporting</p>
+              <h3 class="h4 fw-bold">Workforce reporting solution pilot</h3>
+              <p class="text-muted-custom">A Power Apps and SharePoint-based pilot to improve workforce information capture and tracking across business stakeholders.</p>
+              <p class="small-note fw-bold mb-2">Delivery contribution</p>
+              <ul class="text-muted-custom small ps-3"><li>Led the pilot delivery and coordinated cross-functional inputs.</li><li>Engaged functional leaders and maintained delivery tracking.</li><li>Supported a more consistent submission and tracking process.</li></ul>
+              <div class="mt-3"><span class="case-metric">3,000+ submissions</span><span class="case-metric">70% tracking-efficiency improvement</span></div>
+            </article>
+          </div>
+          <div class="col-lg-4">
+            <article class="case-card">
+              <p class="case-label mb-3">RPM Global · Reporting automation</p>
+              <h3 class="h4 fw-bold">Operational reporting &amp; distribution automation</h3>
+              <p class="text-muted-custom">Improvements to recurring AP/AR reporting and employee email distribution through dashboard delivery and Python-based automation.</p>
+              <p class="small-note fw-bold mb-2">Delivery contribution</p>
+              <ul class="text-muted-custom small ps-3"><li>Coordinated dashboard development, testing and delivery.</li><li>Scoped and delivered automated email distribution for 450 employees.</li><li>Focused on reducing manual consolidation and turnaround time.</li></ul>
+              <div class="mt-3"><span class="case-metric">95.8% less AP/AR reporting effort</span><span class="case-metric">92.5% faster email distribution</span></div>
+            </article>
+          </div>
+        </div>
+        <p class="small-note mt-4">Outcomes are reported figures from the relevant roles and initiatives. Detailed artefacts, budgets, client information and internal implementation details are not published.</p>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="mb-5">
+          <p class="eyebrow mb-3">Selected work &amp; experimentation</p>
+          <h2 class="section-title mb-3">Building, learning &amp; applying technology.</h2>
+          <p class="section-lead">A selection of independent technology prototypes and a proposed data-intelligence initiative that demonstrate curiosity, problem-solving and continuous learning across domains. Project status is stated transparently.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <article class="surface-card project-card">
+              <div class="project-top"><span class="project-symbol">WG / 01</span></div>
+              <div class="d-flex justify-content-between align-items-center gap-2 mt-4 mb-3"><span class="status-pill status-prototype">Personal prototype</span><span class="small-note">Computer vision</span></div>
+              <h3 class="h4 fw-bold">WakeGuard</h3>
+              <p class="text-muted-custom">AI-powered drowsiness-awareness prototype for Android. Uses on-device facial landmark detection to identify prolonged eye closure and trigger audio/vibration alerts.</p>
+              <p class="small-note mb-2">Key capabilities</p>
+              <ul class="text-muted-custom small ps-3"><li>Personalised eye calibration</li><li>Sustained-closure detection</li><li>Privacy-focused local camera processing</li></ul>
+              <div class="border-top pt-3 mt-3" style="border-color: var(--line) !important;"><p class="small-note mb-2">Kotlin · Jetpack Compose · CameraX · MediaPipe</p></div>
+              <a class="small fw-bold d-inline-block mt-2" href="projects/wakeguard/" aria-label="Explore the WakeGuard project case study">Explore WakeGuard case study ↗</a>
+            </article>
+          </div>
+          <div class="col-lg-4">
+            <article class="surface-card project-card">
+              <div class="project-top blue"><span class="project-symbol">GC / 02</span></div>
+              <div class="d-flex justify-content-between align-items-center gap-2 mt-4 mb-3"><span class="status-pill status-prototype">Personal prototype</span><span class="small-note">Computer vision</span></div>
+              <h3 class="h4 fw-bold">Gesture Presentation Control</h3>
+              <p class="text-muted-custom">Python-based prototype for touch-free PowerPoint navigation using webcam-based hand landmark detection and directional swipe recognition.</p>
+              <p class="small-note mb-2">Key capabilities</p>
+              <ul class="text-muted-custom small ps-3"><li>Hand landmark detection</li><li>Directional gesture recognition</li><li>Threshold and cooldown logic</li></ul>
+              <div class="border-top pt-3 mt-3" style="border-color: var(--line) !important;"><p class="small-note mb-2">Python · OpenCV · MediaPipe · PyAutoGUI</p></div>
+            </article>
+          </div>
+          <div class="col-lg-4">
+            <article class="surface-card project-card">
+              <div class="project-top gold"><span class="project-symbol">ESG / 03</span></div>
+              <div class="d-flex justify-content-between align-items-center gap-2 mt-4 mb-3"><span class="status-pill status-progress">Planned / in development</span><span class="small-note">AI + Data Factory</span></div>
+              <h3 class="h4 fw-bold">ESG Disclosure Intelligence</h3>
+              <p class="text-muted-custom">Proposed AI-assisted Data Factory to collect, extract, validate and govern sustainability information from public corporate disclosures.</p>
+              <p class="small-note mb-2">Proposed capabilities</p>
+              <ul class="text-muted-custom small ps-3"><li>Document ingestion and AI-assisted extraction</li><li>Source evidence, validation and human review</li><li>Exception management, SLAs and KPI monitoring</li></ul>
+              <div class="border-top pt-3 mt-3" style="border-color: var(--line) !important;"><p class="small-note mb-2">Python · Pandas · SQL · LLMs · RAG · Power BI</p></div>
+              <p class="small-note mt-2 mb-0">Planned personal initiative; not an enterprise deployment.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capabilities -->
+    <section class="section" id="capabilities">
+      <div class="container">
+        <div class="mb-5">
+          <p class="eyebrow mb-3">Capabilities</p>
+          <h2 class="section-title mb-3">A connected set of business &amp; technology skills.</h2>
+          <p class="section-lead">Combining project delivery, people leadership, operational understanding, analytics and hands-on automation for transformation work across business domains.</p>
+        </div>
+        <div class="row g-3 g-lg-4">
+          <div class="col-md-6 col-lg-4"><div class="surface-card"><div class="icon-box mb-3">◫</div><h3 class="h5 fw-bold">Project &amp; Delivery Management</h3><p class="small-note">Cross-functional delivery coordination, project planning, milestone and dependency tracking, RAID visibility, stakeholder engagement, team leadership, Agile concepts, governance and delivery reporting.</p></div></div>
+          <div class="col-md-6 col-lg-4"><div class="surface-card"><div class="icon-box mb-3">◎</div><h3 class="h5 fw-bold">Business Transformation &amp; Analysis</h3><p class="small-note">Requirements gathering, process improvement, user stories, use cases, process mapping, change management and stakeholder management.</p></div></div>
+          <div class="col-md-6 col-lg-4"><div class="surface-card"><div class="icon-box mb-3">⌘</div><h3 class="h5 fw-bold">Automation &amp; Applications</h3><p class="small-note">Power Automate, Power Apps, SharePoint, Excel VBA, Python automation and application prototyping.</p></div></div>
+          <div class="col-md-6 col-lg-4"><div class="surface-card"><div class="icon-box mb-3">▥</div><h3 class="h5 fw-bold">Data &amp; Analytics</h3><p class="small-note">Power BI, DAX, Power Query, SQL, Advanced Excel, data validation, KPI dashboards, reporting transformation and data storytelling.</p></div></div>
+          <div class="col-md-6 col-lg-4"><div class="surface-card"><div class="icon-box mb-3">✧</div><h3 class="h5 fw-bold">AI &amp; Emerging Technologies</h3><p class="small-note">Generative AI fundamentals, LLM concepts, prompt engineering, computer vision, MediaPipe, OpenCV and AI-assisted workflow automation.</p><p class="small-note mb-0">Applied AI delivery capabilities are actively developing.</p></div></div>
+          <div class="col-md-6 col-lg-4"><div class="surface-card"><div class="icon-box mb-3">◉</div><h3 class="h5 fw-bold">Leadership &amp; Collaboration</h3><p class="small-note">Team leadership, coaching, senior stakeholder management, cross-functional coordination and global collaboration.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Transformation focus -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="focus-panel">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-5">
+              <p class="eyebrow mb-3">Where I'm focusing next</p>
+              <h2 class="section-title mb-3">Moving from automation foundations to AI-enabled transformation.</h2>
+              <p class="text-muted-custom mb-0">Building on established experience in data, reporting and operations while developing practical capabilities to lead responsible AI-enabled change.</p>
+            </div>
+            <div class="col-lg-7">
+              <div class="row g-4">
+                <div class="col-sm-6"><div class="d-flex gap-3"><span class="focus-number">01</span><div><h3 class="h6 fw-bold">AI opportunity &amp; value</h3><p class="small-note mb-0">Business problem framing, feasibility, benefits and adoption.</p></div></div></div>
+                <div class="col-sm-6"><div class="d-flex gap-3"><span class="focus-number">02</span><div><h3 class="h6 fw-bold">Intelligent data operations</h3><p class="small-note mb-0">AI-assisted extraction, validation, exception handling and workflow redesign.</p></div></div></div>
+                <div class="col-sm-6"><div class="d-flex gap-3"><span class="focus-number">03</span><div><h3 class="h6 fw-bold">Responsible AI governance</h3><p class="small-note mb-0">Human oversight, privacy, traceability, evaluation and operational controls.</p></div></div></div>
+                <div class="col-sm-6"><div class="d-flex gap-3"><span class="focus-number">04</span><div><h3 class="h6 fw-bold">Transformation leadership</h3><p class="small-note mb-0">Cross-functional delivery, change leadership and measurable outcomes.</p></div></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education and certifications -->
+    <section class="section" id="credentials">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-6">
+            <p class="eyebrow mb-3">Education</p>
+            <h2 class="h2 fw-bold mb-4">Academic foundation</h2>
+            <div class="cert-line mb-4"><h3 class="h5 fw-bold mb-1">MBA – Finance &amp; Marketing</h3><p class="small-note mb-0">ICFAI Bangalore, Bengaluru · 2009</p></div>
+            <div class="cert-line"><h3 class="h5 fw-bold mb-1">B.Com – Computer Applications</h3><p class="small-note mb-0">Sri Krishna College of Arts &amp; Science, Coimbatore · 2005</p></div>
+          </div>
+          <div class="col-lg-6">
+            <p class="eyebrow mb-3">Certifications &amp; learning</p>
+            <h2 class="h2 fw-bold mb-4">Continuous development</h2>
+            <div class="cert-line mb-4"><h3 class="h6 fw-bold mb-1">Project Management Professional (PMP)</h3><p class="small-note mb-0">Project Management Institute · June 2019 · Current status to be verified</p></div>
+            <div class="cert-line mb-4"><h3 class="h6 fw-bold mb-1">Applied Data Science Certification</h3><p class="small-note mb-0">IIT Palakkad · February 2023</p></div>
+            <div class="cert-line mb-4"><h3 class="h6 fw-bold mb-1">Intermediate Python</h3><p class="small-note mb-0">DataCamp · April 2022</p></div>
+            <div class="cert-line mb-4"><h3 class="h6 fw-bold mb-1">Teradata SQL for Data Warehouses</h3><p class="small-note mb-0">Teradata · April 2015</p></div>
+            <div class="cert-line"><h3 class="h6 fw-bold mb-1">Google Cloud Generative AI Leader – Learning Path</h3><p class="small-note mb-0">Learning completion badge earned · Google Cloud professional certification not yet earned</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="contact-panel">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+              <p class="eyebrow mb-3">Let's connect</p>
+              <h2 class="section-title mb-3">Exploring meaningful transformation opportunities?</h2>
+              <p class="text-muted-custom mb-0">I'm interested in conversations around project and programme delivery, technology leadership, business transformation, data operations and intelligent automation across industries. BFSI is a preferred domain, but I welcome strong opportunities wherever the role offers meaningful ownership, business impact and room to lead change.</p>
+            </div>
+            <div class="col-lg-4">
+              <a class="btn btn-accent w-100 mb-3" href="mailto:prabhakarankayseven@gmail.com?subject=Professional%20Opportunity%20Discussion">Email Me <span aria-hidden="true">↗</span></a>
+              <a class="btn btn-outline-light-custom w-100" href="https://www.linkedin.com/in/prabhakarankay7/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+              <p class="small-note mt-3 mb-0 text-center">prabhakarankayseven@gmail.com</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <p class="small mb-0">© <span id="year">2026</span> Prabhakaran Kesavan. All rights reserved.</p>
+      <div class="d-flex gap-3 small"><a class="footer-link" href="#home">Back to top ↑</a><a class="footer-link" href="https://www.linkedin.com/in/prabhakarankay7/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div>
+    </div>
+  </footer>
+
+  <a class="back-to-top" href="#home" aria-label="Back to top">↑</a>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Update the footer year automatically.
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Close the mobile navigation after a section link is selected.
+    document.querySelectorAll('#mainNav .nav-link').forEach(function (link) {
+      link.addEventListener('click', function () {
+        var menu = document.getElementById('mainNav');
+        if (menu.classList.contains('show')) {
+          bootstrap.Collapse.getOrCreateInstance(menu).hide();
+        }
+      });
+    });
+  </script>
+</body>
+</html>
